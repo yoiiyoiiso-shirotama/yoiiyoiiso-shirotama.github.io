@@ -1,0 +1,10 @@
+:root{--ink:oklch(25% 0.01 260);--muted:oklch(48% 0.01 260);--line:oklch(88% 0.01 260);--accent:oklch(52% 0.12 250);--bg:oklch(99% 0.003 90)}
+html{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif}
+main{max-width:40rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1{font-size:1.6rem;font-style:normal;margin:0 0 .25rem}
+h2{font-size:1.1rem;font-style:normal;margin:2.25rem 0 .5rem;padding-bottom:.25rem;border-bottom:1px solid var(--line)}
+p,li{margin:.4rem 0}
+.sub{color:var(--muted);margin:0 0 2rem}
+a{color:var(--accent)}
+footer{margin-top:3rem;color:var(--muted);font-size:.9rem}
